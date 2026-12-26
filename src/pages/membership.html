@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fffefa">
+  <title>小喵希拉会员服务协议 · 猫猫星球通讯套餐</title>
+  <meta name="description" content="了解小喵希拉通讯套餐的权益、一次性付费、试用及续费时长、到期后的内容访问规则，以及退款与客服联系方式。">
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #302a26;
+      --text: #463e38;
+      --muted: #706761;
+      --accent: #a34410;
+      --line: #e9e4dd;
+      --paper: #fffefa;
+      --soft: #fcf3e5;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+      color: var(--text);
+      background: var(--paper);
+      line-height: 1.88;
+      -webkit-text-size-adjust: 100%;
+      text-size-adjust: 100%;
+      text-underline-offset: .22em;
+    }
+    * { box-sizing: border-box }
+    body, h1, h2, h3, p, dl, dd, ul, ol { margin: 0 }
+    body { overflow-wrap: anywhere; padding-bottom: env(safe-area-inset-bottom) }
+    a { color: var(--accent); text-decoration-thickness: 1px }
+    a:hover { color: #73320d }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 2px }
+    strong, h1, h2, h3, dt { font-weight: 650; color: var(--ink) }
+    .wrap { max-width: 1096px; margin-inline: auto; padding-inline: 52px }
+    .mast { border-bottom: 1px solid var(--line) }
+    .mast .wrap, .brand, .related, .foot { display: flex; align-items: center }
+    .mast .wrap { min-height: 82px; justify-content: space-between; gap: 12px; flex-wrap: wrap }
+    .brand { gap: 10px; color: var(--ink); font-weight: 700; letter-spacing: .04em; font-size: 1.16rem }
+    .brand img { width: 44px; height: 44px; display: block }
+    .related { font-size: .9rem; gap: 24px }
+    .related a { padding-block: 8px; color: var(--muted); text-decoration: none }
+    .related a:hover { color: var(--accent); text-decoration: underline }
+    main.wrap {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 204px;
+      grid-template-areas: "intro toc" "body toc";
+      gap: 0 clamp(48px, 7vw, 88px);
+      align-items: start;
+      padding-top: 54px;
+      padding-bottom: 52px;
+    }
+    .intro { grid-area: intro }
+    .title { position: relative; isolation: isolate; margin-bottom: 24px }
+    .planet { position: absolute; z-index: -1; right: 0; top: 0; width: 152px; height: auto; pointer-events: none }
+    .kicker { display: flex; align-items: center; gap: 9px; font-size: .875rem; font-weight: 600; letter-spacing: .09em; color: var(--accent) }
+    .kicker::before { content: ""; width: 20px; height: 2px; background: #c86c30 }
+    h1 { font-size: clamp(2rem, 4.2vw, 2.8rem); letter-spacing: .035em; margin: 8px 0 12px; line-height: 1.28; font-weight: 750 }
+    .version { color: var(--muted); font-size: .84rem; line-height: 1.6 }
+    .lead { color: var(--text) }
+    .key { margin-top: 22px; padding: 20px 24px; border-radius: 14px; background: var(--soft); font-size: .96rem }
+    .key h2 { display: flex; align-items: center; gap: 8px; font-size: 1.05rem; line-height: 1.6; margin-bottom: 8px; color: #863609 }
+    .key ul { padding-left: 1.25em }
+    .key li::marker { color: #c36a2e }
+    .key li + li { margin-top: 4px }
+    .toc { grid-area: toc; position: sticky; top: 32px; align-self: start; max-height: calc(100vh - 64px); overflow: auto; padding-top: 4px }
+    .toc h2 { font-size: .92rem; letter-spacing: .08em; line-height: 1.6; margin-bottom: 14px }
+    .toc ol { list-style: none; padding: 0; border-left: 1px solid var(--line); margin-left: 1px }
+    .toc a { display: flex; align-items: baseline; gap: 12px; padding: 9px 0 9px 18px; font-size: .91rem; color: #574e46; text-decoration: none; line-height: 1.54; outline-offset: -2px }
+    .toc span, .sections h2 span { font-variant-numeric: tabular-nums; font-family: ui-monospace, "SFMono-Regular", Consolas, monospace }
+    .toc span { font-size: .76rem; color: #887567 }
+    .toc a:hover, .toc a:focus-visible { color: var(--accent); box-shadow: -2px 0 var(--accent); background: linear-gradient(90deg, var(--soft), transparent) }
+    .sections { grid-area: body; min-width: 0 }
+    section { margin-top: 34px; padding-top: 32px; border-top: 1px solid var(--line); scroll-margin-top: 20px }
+    section:first-child { border-top: 0; padding-top: 0 }
+    .sections h2 { display: flex; align-items: baseline; gap: 14px; font-size: 1.34rem; line-height: 1.45; margin-bottom: 16px }
+    .sections h2 span { font-size: .98rem; color: var(--accent); font-weight: 600; letter-spacing: .035em }
+    p + p, dl + p, p + dl, .periods + p { margin-top: .78em }
+    .periods { display: grid; grid-template-columns: repeat(3, 1fr); margin-block: 20px; padding: 16px 0; border-block: 1px solid #e8d7bf; text-align: center; background-color: #fffaf2 }
+    .periods div + div { border-left: 1px solid #e8d7bf }
+    .periods dt { font-size: .9rem; color: #695240 }
+    .periods dd { font-size: .92rem; line-height: 1.6; color: var(--accent) }
+    .periods b { font-weight: 650; font-size: 1.5rem; letter-spacing: -.025em }
+    .rules > div { display: grid; grid-template-columns: 5.8em 1fr; gap: 12px; padding: 13px 0; border-bottom: 1px dashed #e4dcd2 }
+    .rules > div:first-child { padding-top: 0 }
+    .rules > div:last-child { border-bottom: none; padding-bottom: 0 }
+    .rules dt { color: #693d20 }
+    .contact { background: var(--soft); margin: 18px 0; padding: 18px 22px; border-radius: 12px }
+    .contact p + p { margin-top: 6px }
+    .contact a { font-weight: 600 }
+    .foot { font-size: .845rem; color: var(--muted); border-top: 1px solid var(--line); margin-top: 36px; padding-top: 22px; justify-content: space-between; gap: 12px; flex-wrap: wrap }
+    .foot a { padding-block: 6px; white-space: nowrap; text-decoration: none }
+    @media (max-width: 900px) {
+      .wrap { max-width: 764px; padding-inline: 32px }
+      main.wrap { display: block; padding-top: 36px }
+      .toc { position: static; max-height: none; overflow: visible; margin-top: 26px; padding-bottom: 18px; border-bottom: 1px solid var(--line) }
+      .toc h2 { margin-bottom: 8px }
+      .toc ol { display: grid; grid-template-columns: 1fr 1fr; gap: 0 12px; border-left: 0; margin: 0 }
+      .toc a { padding: 9px 0; gap: 8px }
+      .toc a:hover, .toc a:focus-visible { box-shadow: none; background: transparent; text-decoration: underline }
+      .toc span { color: var(--accent) }
+      .planet { width: 128px }
+    }
+    @media (max-width: 540px) {
+      :root { line-height: 1.82 }
+      .wrap { padding-inline: max(20px, env(safe-area-inset-left)) max(20px, env(safe-area-inset-right)) }
+      .mast .wrap { gap: 0 8px; min-height: 64px; padding-block: 8px }
+      .brand { font-size: 1.04rem; gap: 7px }
+      .brand img { height: 36px; width: 36px }
+      .related { font-size: .82rem; gap: 14px }
+      main.wrap { padding-top: 28px; padding-bottom: 32px }
+      .planet { width: 25%; top: 5px }
+      .title { margin-bottom: 17px }
+      .version { font-size: .8rem }
+      .kicker { font-size: .82rem }
+      .key { padding: 16px; font-size: .9375rem; margin-top: 18px }
+      .key h2 { font-size: 1rem }
+      .key li + li { margin-top: 6px }
+      .toc { margin-top: 20px; padding-bottom: 14px }
+      .toc ol { column-gap: 8px }
+      .toc a { font-size: .87rem; gap: 7px }
+      section { margin-top: 26px; padding-top: 26px }
+      .sections h2 { font-size: 1.2rem; gap: 10px; margin-bottom: 12px }
+      .rules > div { display: block; padding-block: 12px }
+      .rules dt { margin-bottom: 3px }
+      .contact { padding: 15px 16px }
+      .foot { font-size: .8rem }
+    }
+    @media (max-width: 355px) {
+      .wrap { padding-inline: 16px }
+      .toc a { font-size: .825rem; gap: 5px }
+      .related { gap: 10px }
+      .planet { width: 21% }
+    }
+    @media (min-width: 901px) and (max-height: 540px) {
+      .toc { position: static; max-height: none }
+    }
+    @media (max-width: 300px) {
+      .planet { display: none }
+      .toc ol { grid-template-columns: 1fr }
+    }
+    @media print {
+      @page { margin: 18mm }
+      :root { background: white; color: #222; font-size: 10.5pt; line-height: 1.65 }
+      .wrap { max-width: none; padding: 0 }
+      main.wrap { display: block; padding-block: 16px }
+      .mast .wrap { min-height: 48px }
+      .brand img { height: 32px; width: 32px }
+      .toc, .planet, .foot a { display: none }
+      h1 { font-size: 22pt }
+      h2, dt { break-after: avoid }
+      .rules > div, .key, .contact, .periods { break-inside: avoid }
+      section { margin-top: 16px; padding-top: 16px }
+      a { color: inherit }
+      p { orphans: 2; widows: 2 }
+    }
+  </style>
+</head>
+<body id="top">
+  <header class="mast">
+    <div class="wrap">
+      <div class="brand">
+        <img width="44" height="44" alt="" src="data:image/png;base64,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">
+        小喵希拉
+      </div>
+      <nav class="related" aria-label="相关协议">
+        <a href="https://sync-xyz.com/terms/">用户协议</a>
+        <a href="https://sync-xyz.com/privacy/">隐私政策</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="intro">
+      <div class="title">
+        <div class="kicker">猫猫星球通讯套餐</div>
+        <h1>会员服务协议</h1>
+        <p class="version">版本 1.0　·　自首次公示之日起生效</p>
+        <svg class="planet" viewBox="0 0 160 108" fill="none" focusable="false" aria-hidden="true">
+          <g transform="rotate(-21 82 56)">
+            <ellipse cx="82" cy="56" rx="76" ry="17" stroke="#dab37e" stroke-dasharray="3 5"/>
+            <circle cx="82" cy="56" r="34" fill="#f7d699"/>
+            <path d="M50 45c13 5 49 6 64 0M48 55c19 7 50 7 68 0M56 77c12 4 39 4 52 0" stroke="#ffedc8" stroke-width="5"/>
+            <path d="M49 46c-43 5-38 20 33 20s76-15 33-20" stroke="#bc6f32" stroke-width="2.5" stroke-linecap="round"/>
+          </g>
+          <path d="M28 10q1 10 10 11-9 1-10 11-1-10-10-11 9-1 10-11M132 67q1 8 8 9-7 1-8 9-1-8-8-9 7-1 8-9" fill="#cf7f39"/>
+          <circle cx="121" cy="12" r="3" fill="#e6b978"/>
+          <circle cx="47" cy="91" r="2" fill="#bc6f32"/>
+        </svg>
+      </div>
+      <p class="lead">本协议由您与心芯相栖（北京）科技有限公司（以下简称“我们”）订立，适用于小喵希拉的“猫猫星球通讯套餐”。</p>
+      <aside class="key" aria-labelledby="important">
+        <h2 id="important">购买前请留意</h2>
+        <ul>
+          <li><strong>一次性付费，到期不自动续费。</strong>付款前请核对账号、套餐时长和总价。</li>
+          <li>提前续费，剩余时长保留。您可以查看<a href="#time">有效期</a>和<a href="#expiry">到期后保留的权益</a>。</li>
+          <li>扣款后未到账，请勿重复付款。您可查看<a href="#refund">退款说明</a>或<a href="#contact">联系客服</a>。</li>
+        </ul>
+      </aside>
+    </div>
+
+    <nav class="toc" aria-label="协议目录">
+      <h2>协议目录</h2>
+      <ol>
+        <li><a href="#service"><span aria-hidden="true">01</span>服务内容与适用范围</a></li>
+        <li><a href="#payment"><span aria-hidden="true">02</span>套餐价格与付款</a></li>
+        <li><a href="#time"><span aria-hidden="true">03</span>有效期与续费</a></li>
+        <li><a href="#expiry"><span aria-hidden="true">04</span>到期后的权益</a></li>
+        <li><a href="#minor"><span aria-hidden="true">05</span>未成年人保护</a></li>
+        <li><a href="#refund"><span aria-hidden="true">06</span>支付异常与退款</a></li>
+        <li><a href="#account"><span aria-hidden="true">07</span>账号与个人信息</a></li>
+        <li><a href="#changes"><span aria-hidden="true">08</span>服务变更与责任</a></li>
+        <li><a href="#contact"><span aria-hidden="true">09</span>客服与争议解决</a></li>
+      </ol>
+    </nav>
+
+    <div class="sections">
+      <section id="service" aria-labelledby="service-title">
+        <h2 id="service-title"><span>01</span>服务内容与适用范围</h2>
+        <p>本协议是<a href="https://sync-xyz.com/terms/">《小喵希拉用户协议》</a>的补充。通讯套餐相关事项优先适用本协议。您下单时确认的权益、时长、价格和优惠条件也是双方约定的一部分。如有疑问，请在购买前联系我们。如不同意，请勿下单。</p>
+        <p>套餐有效期内，您可以与小喵文字聊天、发送照片、语音互动，使用“一起吃”和学习讨论，阅读完整日记、拆虚拟礼物、解锁 Vlog。部分功能需要相机、麦克风等权限，拒绝授权仅影响相关功能。</p>
+        <p><strong>小喵是 AI 虚拟角色。</strong>生成的内容可能有误，请核实重要信息，勿将其作为医疗诊断、心理治疗或紧急救助的依据。您可随时结束互动。开通套餐后，安全提醒和未成年人保护措施仍然有效。</p>
+      </section>
+
+      <section id="payment" aria-labelledby="payment-title">
+        <h2 id="payment-title"><span>02</span>套餐价格与付款</h2>
+        <dl class="periods" aria-label="各档套餐的有效时长">
+          <div><dt>月卡</dt><dd><b>30</b> 天</dd></div>
+          <div><dt>季卡</dt><dd><b>90</b> 天</dd></div>
+          <div><dt>年卡</dt><dd><b>365</b> 天</dd></div>
+        </dl>
+        <p>套餐价格和优惠条件以购买时页面明示的信息为准。月均价格仅供比较，<strong>付款时一次付清，到期不自动扣款。</strong>调价不影响已成立的订单。</p>
+        <p>Android 端使用微信支付，iOS 端使用 Apple App 内购买。若支付确认页的商品或金额与购买页不符，请暂停付款并联系我们。</p>
+        <p>核验支付成功后，我们会将权益发放至下单时登录的小喵希拉账号。您可在“我的”查看套餐状态和到期时间。更换设备请登录原账号。</p>
+      </section>
+
+      <section id="time" aria-labelledby="time-title">
+        <h2 id="time-title"><span>03</span>有效期与续费</h2>
+        <p>购买或兑换的时长从权益到账时起算。<strong>如有剩余时长，新时长从原到期时间起顺延。</strong>每 24 小时计一天，未使用期间也连续计时。</p>
+        <p>注册试用和硬件体验免费，领取条件和期限见相应页面。<strong>激活硬件会替换剩余的注册试用或硬件体验，已购买或兑换的剩余时长保留。</strong>体验结束后不会自动收费。</p>
+      </section>
+
+      <section id="expiry" aria-labelledby="expiry-title">
+        <h2 id="expiry-title"><span>04</span>到期后的权益</h2>
+        <p>全部时长用完后，您仍可浏览聊天记录和礼物柜。<strong>创始饲养官可继续免费进行普通文字聊天</strong>，并保留付费限制上线前收到的日记全文。发送照片、语音互动等会员功能需重新开通。</p>
+        <dl class="rules">
+          <div><dt>日记</dt><dd>到期前收到的日记仍可读全文。到期后新收到的日记可能仅显示预览，重新开通后可读全文。</dd></div>
+          <div><dt>礼物与 Vlog</dt><dd>已拆礼物和已解锁的 Vlog 仍可回看，付费限制上线前收到的 Vlog 也可观看。拆开未拆礼物或首次解锁 Vlog 需要有效套餐。</dd></div>
+        </dl>
+        <p>以上规则适用于同一账号中仍保存的内容。重新开通无法恢复已删除或依法移除的内容。</p>
+      </section>
+
+      <section id="minor" aria-labelledby="minor-title">
+        <h2 id="minor-title"><span>05</span>未成年人保护</h2>
+        <p><strong>未满 18 周岁的用户请与监护人共同阅读协议，在其同意和指导下使用服务。青少年模式下无法购买套餐。</strong>向不满 14 周岁的用户提供 AI 陪伴服务或处理其个人信息前，我们会先取得监护人同意。我们不向未成年人提供虚拟伴侣、虚拟亲属等虚拟亲密关系服务。</p>
+        <p>不满 8 周岁应由监护人代理购买。其他未成年人超出其年龄、智力适应范围的消费，应由监护人代理或依法同意、追认。发现未经授权的消费，监护人可联系客服，我们会核实并依法处理退款等请求。</p>
+      </section>
+
+      <section id="refund" aria-labelledby="refund-title">
+        <h2 id="refund-title"><span>06</span>支付异常与退款</h2>
+        <p><strong>误购、重复扣款、付款后未到账或需要退款，请保留凭证并<a href="#contact">联系客服</a>。</strong>核实重复扣款后，我们会退还多收的款项。如我们未按约提供服务，您可依法要求继续履行、补足权益或退款，并依法主张赔偿。</p>
+        <p>我们会结合订单约定、实付金额和服务履行情况依法核实申请，说明可退金额、计算方式及对剩余时长的影响。您依法享有的解除合同、退款及索赔权利不受影响。</p>
+        <p>退款原则上原路退回。Apple 内购也可按<a href="https://support.apple.com/zh-cn/118223">官方指引</a>申请。实际到账时间取决于支付渠道的处理进度。</p>
+      </section>
+
+      <section id="account" aria-labelledby="account-title">
+        <h2 id="account-title"><span>07</span>账号与个人信息</h2>
+        <p>请妥善保管账号，勿出租、出售账号、多人共享个人套餐或冒用他人资格。发现异常登录或扣款请及时联系我们。注销前请核对剩余时长和未结订单，注销不影响您依法维权。</p>
+        <p>为核验资格、完成交易、发放权益和处理售后，我们会在必要范围内处理账号、套餐及订单信息。微信支付或 Apple 会处理相应交易信息。详情及您的权利见<a href="https://sync-xyz.com/privacy/">《小喵希拉隐私政策》</a>。需要另行告知或取得单独同意的，我们将依法办理。</p>
+      </section>
+
+      <section id="changes" aria-labelledby="changes-title">
+        <h2 id="changes-title"><span>08</span>服务变更与责任</h2>
+        <p>我们会公示协议更新，显著提示重大变更并依法征得必要的同意。<strong>我们不会通过修改协议单方面提高已购套餐价格或降低已承诺的权益。</strong></p>
+        <p>如遇故障，我们会及时恢复服务。如停止服务，我们会依法提前通知。对受影响的订单，我们会依法补足时长、退款或采取其他补救措施。双方依法承担相应的违约责任。</p>
+        <p>如有证据表明存在盗用账号、伪造交易等行为，我们可在必要范围内限制相关功能，并告知原因和申诉渠道。您可申请复核。确属误判的，我们会及时解除限制并弥补权益损失。</p>
+      </section>
+
+      <section id="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title"><span>09</span>客服与争议解决</h2>
+        <p>如需咨询、开票、退款、投诉、举报或申诉，请通过以下方式联系我们。</p>
+        <div class="contact">
+          <p><strong>App 内</strong>　我的 → 关于我们 → 投诉反馈</p>
+          <p><strong>客服邮箱</strong>　<a href="mailto:service@sync-xyz.com">service@sync-xyz.com</a></p>
+          <p>我们将在收到请求后 <strong>7 个工作日内首次反馈</strong>。如法定时限更短，按更短时限处理。首次回复时间与退款到账时间不同。</p>
+        </div>
+        <p>查询订单时请提供交易渠道和订单号。<strong>请勿发送支付密码、短信验证码或完整银行卡号。</strong></p>
+        <p>本协议适用中华人民共和国法律。发生争议时，双方可协商解决。您也可依法申请调解、向有关部门投诉或向有管辖权的人民法院提起诉讼。</p>
+      </section>
+
+      <footer class="foot">
+        <span>心芯相栖（北京）科技有限公司</span>
+        <a href="#top">返回顶部 ↑</a>
+      </footer>
+    </div>
+  </main>
+</body>
+</html>
